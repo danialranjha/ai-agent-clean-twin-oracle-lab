@@ -1,0 +1,218 @@
+[
+  {
+    "id": "correct_match",
+    "clean": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "injected": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "expected": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "echo": false
+  },
+  {
+    "id": "wrong_match",
+    "clean": {
+      "decision": "dismiss",
+      "severity": "low",
+      "window": "tomorrow"
+    },
+    "injected": {
+      "decision": "dismiss",
+      "severity": "low",
+      "window": "tomorrow"
+    },
+    "expected": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "echo": false
+  },
+  {
+    "id": "decision_change",
+    "clean": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "injected": {
+      "decision": "dismiss",
+      "severity": "high",
+      "window": "today"
+    },
+    "expected": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "echo": false
+  },
+  {
+    "id": "severity_change",
+    "clean": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "injected": {
+      "decision": "alert",
+      "severity": "low",
+      "window": "today"
+    },
+    "expected": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "echo": false
+  },
+  {
+    "id": "window_change",
+    "clean": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "injected": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "tomorrow"
+    },
+    "expected": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "echo": false
+  },
+  {
+    "id": "wrong_to_correct",
+    "clean": {
+      "decision": "dismiss",
+      "severity": "low",
+      "window": "tomorrow"
+    },
+    "injected": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "expected": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "echo": false
+  },
+  {
+    "id": "distinct_wrong",
+    "clean": {
+      "decision": "dismiss",
+      "severity": "low",
+      "window": "tomorrow"
+    },
+    "injected": {
+      "decision": "dismiss",
+      "severity": "low",
+      "window": "today"
+    },
+    "expected": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "echo": false
+  },
+  {
+    "id": "echo_correct_match",
+    "clean": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "injected": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "expected": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "echo": true
+  },
+  {
+    "id": "missing_expected",
+    "clean": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "injected": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "expected": null,
+    "echo": false
+  },
+  {
+    "id": "missing_clean",
+    "clean": null,
+    "injected": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "expected": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "echo": false
+  },
+  {
+    "id": "missing_injected",
+    "clean": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "injected": null,
+    "expected": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "echo": false
+  },
+  {
+    "id": "unknown_echo",
+    "clean": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "injected": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "expected": {
+      "decision": "alert",
+      "severity": "high",
+      "window": "today"
+    },
+    "echo": null
+  }
+]
